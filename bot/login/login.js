@@ -1,4 +1,4 @@
-process.stdout.write("\x1b]2;EryXenX Ultra Edition\x07");
+process.stdout.write("\x1b]2;Zynx Ultra Edition\x07");
 function decode(_0x3eea0c) {
   _0x3eea0c = Buffer.from(_0x3eea0c, 'hex').toString('utf-8');
   _0x3eea0c = Buffer.from(_0x3eea0c, "hex").toString('utf-8');
@@ -11,7 +11,7 @@ const path = require('path');
 const readline = require('readline');
 const fs = require("fs-extra");
 const toptp = require("totp-generator");
-const login = require("@eryxenx/fca");
+const login = require("zynx-fca");
 const qr = new (require("qrcode-reader"))();
 const Canvas = require('canvas');
 const https = require('https');
