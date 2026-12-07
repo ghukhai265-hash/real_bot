@@ -12,7 +12,7 @@
   "antiInbox": false,
   "language": "en",
   "notesLanguage": "change language using ISO 639-1 code",
-  "nickNameBot": "ZYNX AI",
+  "nickNameBot": "RIDH'S ASIST",
   "prefix": "/",
   "enableTypingIndicator": true,
   "notesTypingIndicator": "true = show 'is typing...' for the humanizer delay before replying | false = reply instantly, no typing shown",
@@ -37,7 +37,7 @@
     "ignoreCommand": []
   },
   "adminBot": [
-    "61596690328595"
+    "61595452016831"
   ],
   "reactUnsend": {
     "enable": true,
